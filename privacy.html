@@ -26,7 +26,7 @@
 <main>
 <article>
   <h1>Privacy Policy for AirSill: Cleaning Planner</h1>
-  <p class="meta">Effective date: 11 December 2026</p>
+  <p class="meta">Effective date: 24 December 2026</p>
 
   <p>This Privacy Policy explains how the mobile app AirSill: Cleaning Planner (“AirSill”, “the app”) handles information on Android and iOS. The app is developed by Yevhen Shevchenko (FOP Shevchenko Yevhen Viktorovych / ФОП Шевченко Євген Вікторович), an individual entrepreneur registered in Ukraine (“we”, “us”).</p>
   <p>Contact: <a href="mailto:usoft.airsill@gmail.com">usoft.airsill@gmail.com</a></p>
@@ -35,7 +35,7 @@
   <ul>
     <li>AirSill has no account, no sign-in and no server of ours. Your rooms, chores and cleaning history stay on your device. We do not receive them.</li>
     <li>The app shows a banner ad from Google AdMob on some screens. The Google Mobile Ads SDK collects some device data on its own to show and measure ads and to prevent fraud. You control ad personalization through the consent form and the ad privacy item in Settings.</li>
-    <li>When the app runs into an error or crashes, it sends a technical error report to our error monitoring service, Sentry. The report does not contain your rooms, chores, IP address or advertising identifier.</li>
+    <li>The app sends technical data to our error monitoring service, Sentry: error and crash reports, a short record that the app was opened, and speed measurements from a small share of app sessions. This data never contains your room or chore names or your advertising identifier. Sentry does not store your IP address, but uses it to work out your approximate location (country and city).</li>
     <li>There are no in-app purchases.</li>
   </ul>
 
@@ -54,7 +54,7 @@
   <h2>2. Advertising (Google AdMob)</h2>
   <p>AirSill shows banner ads through Google AdMob, provided by Google LLC / Google Ireland Limited. To serve ads, the Google Mobile Ads SDK may collect and process:</p>
   <ul>
-    <li>device and advertising identifiers: the Android Advertising ID or, on iOS, the Identifier for Advertisers (IDFA) if you allow tracking, plus the identifier for vendors;</li>
+    <li>device and advertising identifiers: the Android Advertising ID or, on iOS, the Identifier for Advertisers (IDFA) if you allow tracking, plus app-level identifiers: the identifier for vendors on iOS and the app set ID on Android;</li>
     <li>IP address, which can be used to estimate your approximate location;</li>
     <li>app and ad interaction data, such as app launches, ad views and taps;</li>
     <li>diagnostics: crash and performance data of the ads SDK;</li>
@@ -65,24 +65,32 @@
   <p><strong>Your choices about ads</strong></p>
   <ul>
     <li>Consent. In the EEA, the UK, Switzerland and other regions where it is required, the app shows Google’s consent form before ads are requested. You can agree, refuse or choose specific purposes. If you refuse, Google may still show non-personalized or limited ads.</li>
-    <li>You can change your choice at any time in the app: Settings → Ads and privacy.</li>
+    <li>You can change your choice at any time in the app: Settings → Ads and privacy. The app shows this item in regions where a privacy choice about ads is required.</li>
     <li>iOS tracking. On iOS the app asks for permission to track (App Tracking Transparency). If you do not allow it, the IDFA is not shared. You can change this in iOS Settings → Privacy &amp; Security → Tracking.</li>
     <li>Android advertising ID. You can reset or delete it in Android Settings → Privacy → Ads (or Google → Ads).</li>
   </ul>
 
-  <h2>3. Error reports (Sentry)</h2>
-  <p>To find and fix bugs, the app sends a report to Sentry, an error monitoring service provided by Functional Software, Inc. (USA), when an error occurs or the app crashes. Our Sentry project stores its data in the European Union (Frankfurt, Germany). A report contains:</p>
+  <h2>3. Error and performance data (Sentry)</h2>
+  <p>To find and fix bugs and slow screens, the app sends technical data to Sentry, an error monitoring service provided by Functional Software, Inc. (USA). Our Sentry project stores its data in the European Union (Frankfurt, Germany). The app sends:</p>
   <ul>
-    <li>error details: the error message, the place in the app’s code where it happened and the screen that was open;</li>
-    <li>recent app events before the error, such as screen changes and button taps, without any text you entered;</li>
-    <li>app and device information: app version, device model, operating system and version, language, memory and storage, screen size;</li>
-    <li>a random installation identifier created by the Sentry SDK, used only to count affected installations. It is not linked to you or to any advertising identifier.</li>
+    <li>an error report when an error occurs or when the app crashes or freezes;</li>
+    <li>a session record each time you use the app: when it was opened, for how long, and whether it crashed. It shows us how stable a version is;</li>
+    <li>performance measurements from about 5% of app sessions: how long screens take to open and to respond to taps.</li>
   </ul>
-  <p>Sentry is set up not to store IP addresses and to remove user details from reports. Reports never include your room or chore names or backup files. We use them only to keep the app working, based on our legitimate interest in providing a stable app (Article 6(1)(f) GDPR). Sentry processes the reports on our behalf as a data processor; some processing may involve transfers to the United States under the EU Standard Contractual Clauses. Reports are deleted automatically after no more than 90 days. Learn more in <a href="https://sentry.io/privacy/">Sentry’s Privacy Policy</a>.</p>
+  <p>This data contains:</p>
+  <ul>
+    <li>in error reports, the error message and the place in the app’s code where it happened;</li>
+    <li>the screen that was open;</li>
+    <li>in error reports, recent app events before the error, such as screen changes and button taps, without any text you entered;</li>
+    <li>app and device information: app version, device model, operating system and version, language, memory and storage, screen size;</li>
+    <li>your approximate location: country, region and city. Sentry works it out from the IP address when the data arrives. It helps us see whether a problem is limited to one country or network;</li>
+    <li>an installation identifier created by the Sentry SDK, used only to count affected installations. We cannot link it to you, and it is not an advertising identifier.</li>
+  </ul>
+  <p>Sentry is set up not to store IP addresses and to remove user details. The data never includes your room or chore names or backup files. We use it only to keep the app working, based on our legitimate interest in providing a stable app (Article 6(1)(f) GDPR). Sentry processes the data on our behalf as a data processor; some processing may involve transfers to the United States under the EU Standard Contractual Clauses. Error reports are deleted automatically after no more than 90 days, and performance measurements after no more than 13 months. Session records are kept for Sentry’s standard retention period. Learn more in <a href="https://sentry.io/privacy/">Sentry’s Privacy Policy</a>.</p>
 
   <h2>4. Permissions</h2>
   <ul>
-    <li>Internet and network state: to load ads and send error reports. The rest of the app works offline.</li>
+    <li>Internet and network state: to load ads and to send error and performance data. The rest of the app works offline.</li>
     <li>Notifications: only if you turn on the daily reminder.</li>
     <li>Advertising ID (Android) / tracking request (iOS): used by the Google Mobile Ads SDK as described above.</li>
   </ul>
@@ -92,13 +100,18 @@
   <p>If you email us, we receive your email address and your message. We use them only to answer you and keep them only as long as needed. We do not add you to any mailing list.</p>
 
   <h2>6. Data sharing and sale</h2>
-  <p>We do not sell, rent or share your personal data. The app sends data only to Google, through the ads SDK (section 2), and to Sentry, which processes error reports on our behalf (section 3).</p>
+  <p>We do not sell or rent your personal data for money. The app sends data to two companies only:</p>
+  <ul>
+    <li>Google, through the ads SDK, for advertising, analytics and fraud prevention (section 2);</li>
+    <li>Sentry, which processes error and performance data on our behalf (section 3).</li>
+  </ul>
+  <p>Under some US state privacy laws, passing device data to Google for personalized ads may count as “selling” or “sharing” personal data or as targeted advertising. Where such a law applies to you, you can opt out in the app: Settings → Ads and privacy.</p>
 
   <h2>7. Data retention and deletion</h2>
   <ul>
     <li>Your home plan stays on your device until you delete it or uninstall the app. Uninstalling deletes the app’s data from the device; backup files you exported stay where you saved them.</li>
     <li>Data collected by Google through the ads SDK is kept under Google’s retention policies.</li>
-    <li>Error reports are deleted from Sentry automatically after no more than 90 days. Because they carry no identifier we can link to you, we cannot find a specific person’s reports, but you can still write to us with any request.</li>
+    <li>Error reports are deleted from Sentry automatically after no more than 90 days, and performance measurements after no more than 13 months. Because this data carries no identifier we can link to you, we cannot find a specific person’s records, but you can still write to us with any request.</li>
   </ul>
 
   <h2>8. Children</h2>
@@ -108,7 +121,7 @@
   <p>Depending on where you live (for example, under the EU and UK GDPR, the Law of Ukraine “On Personal Data Protection” or US state privacy laws), you may have the right to access, correct or delete your personal data, to object to or restrict its processing and to withdraw consent. For data collected by the ads SDK, use the in-app ad privacy settings, the device settings above, or contact Google. For anything else, write to <a href="mailto:usoft.airsill@gmail.com">usoft.airsill@gmail.com</a>. You also have the right to complain to your local data protection authority.</p>
 
   <h2>10. Security</h2>
-  <p>Your data stays in the app’s private storage, which other apps cannot read. Ad data and error reports are encrypted in transit.</p>
+  <p>Your data stays in the app’s private storage, which other apps cannot read. Ad data and the data sent to Sentry are encrypted in transit.</p>
 
   <h2>11. Changes to this policy</h2>
   <p>We may update this policy when the app changes. The new version will be published on this page with a new effective date.</p>
